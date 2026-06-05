@@ -1,0 +1,4 @@
+python-dotenv
+yt-dlp[default]
+ffmpeg-python
+imageio-ffmpeg
