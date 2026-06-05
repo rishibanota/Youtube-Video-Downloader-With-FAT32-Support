@@ -22,7 +22,7 @@ A Python script that downloads YouTube videos using `yt-dlp` and splits large do
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/<your-username>/Youtube-Video-Downloader-With-FAT32-Support.git
+git clone https://github.com/rishibanota/Youtube-Video-Downloader-With-FAT32-Support.git
 cd Youtube-Video-Downloader-With-FAT32-Support
 ```
 
